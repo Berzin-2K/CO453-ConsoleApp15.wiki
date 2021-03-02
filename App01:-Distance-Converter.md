@@ -36,7 +36,7 @@ This diagram was created in Visual Studio, but it is a feature that must be adde
 ## Console Testing: Screen Shots (16 Marks)
 ![Screen Shot](https://github.com/Berzin-2K/CO453-ConsoleApp15/blob/master/ConsoleAppProject/App01/app01%20-%20distance%20converter%20terminal%20screenshot.png)
 ## Unit Testing (24 Marks)
-![Unit Testing](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/UnitTests-App01.jpg)
+![Unit Testing](https://github.com/Berzin-2K/CO453-ConsoleApp15/blob/master/ConsoleAppProject/App01/distance%20converter%20test%20screen%20shot.png)
 
 *This screen shot needs replacing by the students own unit testing*
 ## Web App Screen Shots (16 Marks)
