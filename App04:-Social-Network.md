@@ -28,7 +28,7 @@ The user can:-
 *to be replaced by the student*
 ![Class Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04%20Inheritance.jpg)
 ## Testing (18 marks)
-https://github.com/Berzin-2K/CO453-ConsoleApp15/blob/d412de265ca78f5f8ea1125ca972ea3cf347a3c3/ConsoleAppProject/App04/testing%20screenshots/screenshot%201.png
+![Screen Shot]
 (https://github.com/Berzin-2K/CO453-ConsoleApp15/blob/master/ConsoleAppProject/App04/testing%20screenshots/screenshot%202.png)
 (https://github.com/Berzin-2K/CO453-ConsoleApp15/blob/master/ConsoleAppProject/App04/testing%20screenshots/screenshot%203.png)
 (https://github.com/Berzin-2K/CO453-ConsoleApp15/blob/master/ConsoleAppProject/App04/testing%20screenshots/screenshot%204.png)
