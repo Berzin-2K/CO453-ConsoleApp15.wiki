@@ -29,7 +29,7 @@ The user can:-
 ![Class Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04%20Inheritance.jpg)
 ## Testing (18 marks)
 ![ScreenShot](https://github.com/Berzin-2K/CO453-ConsoleApp15/blob/master/ConsoleAppProject/App04/testing%20screenshots/screenshot%201.jpg)
-(https://github.com/Berzin-2K/CO453-ConsoleApp15/blob/master/ConsoleAppProject/App04/testing%20screenshots/screenshot%202.jpg)
+![ScreenShot](https://github.com/Berzin-2K/CO453-ConsoleApp15/blob/master/ConsoleAppProject/App04/testing%20screenshots/screenshot%202.jpg)
 ### Black Box Testing
 *NONE*
 ## Evaluation (20 Marks)
