@@ -30,6 +30,8 @@ The user can:-
 ## Testing (18 marks)
 ![ScreenShot](https://github.com/Berzin-2K/CO453-ConsoleApp15/blob/master/ConsoleAppProject/App04/testing%20screenshots/screenshot%201.jpg)
 ![ScreenShot](https://github.com/Berzin-2K/CO453-ConsoleApp15/blob/master/ConsoleAppProject/App04/testing%20screenshots/screenshot%202.jpg)
+![ScreenShot](https://github.com/Berzin-2K/CO453-ConsoleApp15/blob/master/ConsoleAppProject/App04/testing%20screenshots/screenshot%203.jpg)
+![ScreenShot](https://github.com/Berzin-2K/CO453-ConsoleApp15/blob/master/ConsoleAppProject/App04/testing%20screenshots/screenshot%204.jpg)
 ### Black Box Testing
 *NONE*
 ## Evaluation (20 Marks)
