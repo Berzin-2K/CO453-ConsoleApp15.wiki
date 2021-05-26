@@ -40,7 +40,9 @@ As this is a simpler game than App05, students can get 80% by implementing the m
 *This must be reverse engineered after coding is completed*
 ## Game Testing
 ### Screen Shots (20 Marks)
-*At least 4 screen shots Game start, middle and ending (win and lose)*
+https://github.com/Berzin-2K/CO453-ConsoleApp15/blob/master/ConsoleAppProject/App05/test%201%2B2.jpg 
+https://github.com/Berzin-2K/CO453-ConsoleApp15/blob/master/ConsoleAppProject/App05/test%203.jpg
+https://github.com/Berzin-2K/CO453-ConsoleApp15/blob/master/ConsoleAppProject/App05/console%20screenshot.jpg
 ### Game Walkthrough (20 Marks awarded in Testing)
 *A live demonstration or video of winning the game*
 *An live demonstration or video example of loosing the game*
